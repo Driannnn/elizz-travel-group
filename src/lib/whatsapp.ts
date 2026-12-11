@@ -1,5 +1,5 @@
 export const COMPANY_INFO = {
-  brandName: "ELIZZ TRAVEL GROUP",
+  brandName: "EL IZZ TRAVEL GROUP",
   legalName: "PT. EL IZZ TRAVEL GROUP",
   tagline: "Ibadah Nyaman, Hati Tenang di Tanah Suci",
   subTagline: "Terpercaya & Amanah",
@@ -33,7 +33,7 @@ export const COMPANY_INFO = {
 
 export function buildWhatsAppUrl(customMessage?: string): string {
   const defaultMessage =
-    "Assalamu'alaikum ELIZZ TRAVEL GROUP, saya ingin berkonsultasi mengenai perjalanan ibadah Umroh.";
+    "Assalamu'alaikum EL IZZ TRAVEL GROUP, saya ingin berkonsultasi mengenai perjalanan ibadah Umroh.";
   const text = encodeURIComponent(customMessage || defaultMessage);
   return `https://wa.me/${COMPANY_INFO.whatsappNumber}?text=${text}`;
 }

@@ -60,7 +60,7 @@ export function Header() {
                 href={COMPANY_INFO.socials.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Instagram ELIZZ TRAVEL GROUP"
+                aria-label="Instagram EL IZZ TRAVEL GROUP"
                 className="inline-flex h-7 w-7 items-center justify-center rounded text-white/90 transition-colors hover:bg-emerald-forest hover:text-gold-light"
               >
                 <Instagram className="h-3.5 w-3.5" aria-hidden="true" />
@@ -69,7 +69,7 @@ export function Header() {
                 href={COMPANY_INFO.socials.facebookUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Facebook ELIZZ TRAVEL GROUP"
+                aria-label="Facebook EL IZZ TRAVEL GROUP"
                 className="inline-flex h-7 w-7 items-center justify-center rounded text-white/90 transition-colors hover:bg-emerald-forest hover:text-gold-light"
               >
                 <Facebook className="h-3.5 w-3.5" aria-hidden="true" />
@@ -78,7 +78,7 @@ export function Header() {
                 href={COMPANY_INFO.socials.youtubeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="YouTube ELIZZ TRAVEL GROUP"
+                aria-label="YouTube EL IZZ TRAVEL GROUP"
                 className="inline-flex h-7 w-7 items-center justify-center rounded text-white/90 transition-colors hover:bg-emerald-forest hover:text-gold-light"
               >
                 <Youtube className="h-4 w-4" aria-hidden="true" />
@@ -93,7 +93,7 @@ export function Header() {
             <Link
               href="/"
               className="flex shrink-0 items-center gap-3 rounded-lg py-1"
-              aria-label="Beranda ELIZZ TRAVEL GROUP"
+              aria-label="Beranda EL IZZ TRAVEL GROUP"
             >
               <img
                 src="/images/brand/logo-elizz.png"
@@ -104,7 +104,7 @@ export function Header() {
               />
               <div className="leading-tight">
                 <span className="block font-display text-lg font-bold tracking-wide text-emerald-deep sm:text-xl">
-                  ELIZZ TRAVEL GROUP
+                  EL IZZ TRAVEL GROUP
                 </span>
                 <span className="block text-[11px] font-semibold tracking-wider text-gold-ink uppercase">
                   Biro Perjalanan Khusus Umroh

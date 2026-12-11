@@ -4,11 +4,9 @@ import { NAV_ITEMS } from "@/data/site";
 import { COMPANY_INFO, buildWhatsAppUrl } from "@/lib/whatsapp";
 
 const UMRAH_SERVICES = [
-  { label: "Umroh Syawwal 2027 (Resmi)", href: "/paket/umroh-syawwal-2027" },
-  { label: "Umroh Reguler", href: "/#paket-umroh" },
-  { label: "Umroh Plus", href: "/#paket-umroh" },
-  { label: "Umroh Ramadhan", href: "/#paket-umroh" },
-  { label: "Umroh VIP", href: "/#paket-umroh" },
+  { label: "Umroh Syawwal 2027", href: "/paket/umroh-syawwal-2027" },
+  { label: "Umroh Awal Ramadhan 2027", href: "/paket/umroh-awal-ramadhan-2027" },
+  { label: "Semua Program Umroh", href: "/#paket-umroh" },
 ];
 
 export function Footer() {
@@ -22,14 +20,14 @@ export function Footer() {
               <Link href="/" className="inline-flex items-center gap-3">
                 <img
                   src="/images/brand/logo-elizz.png"
-                  alt="Logo ELIZZ TRAVEL GROUP"
+                  alt="Logo EL IZZ TRAVEL GROUP"
                   width={52}
                   height={52}
                   className="h-13 w-13 rounded-lg bg-white/95 p-1 object-contain"
                 />
                 <div>
                   <span className="block font-display text-2xl font-bold text-white">
-                    ELIZZ TRAVEL GROUP
+                    EL IZZ TRAVEL GROUP
                   </span>
                   <span className="block text-xs font-semibold tracking-wider text-gold-light uppercase">
                     {COMPANY_INFO.legalName}
@@ -148,7 +146,7 @@ export function Footer() {
           </div>
 
           <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/15 pt-6 pb-20 text-center text-xs text-white/80 lg:flex-row lg:text-left">
-            <p>© 2026 ELIZZ TRAVEL GROUP. All Rights Reserved.</p>
+            <p>© 2026 EL IZZ TRAVEL GROUP. All Rights Reserved.</p>
             <p>
               Rekening Resmi: {COMPANY_INFO.bankName} {COMPANY_INFO.bankAccount} a.n.{" "}
               {COMPANY_INFO.bankHolder}

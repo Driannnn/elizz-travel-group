@@ -66,7 +66,7 @@ export function ConsultationModal({
             id="consult-modal-title"
             className="mt-1 font-display text-2xl font-bold text-emerald-deep sm:text-3xl"
           >
-            Konsultasi Bersama Tim ELIZZ TRAVEL GROUP
+            Konsultasi Bersama Tim EL IZZ TRAVEL GROUP
           </h2>
           <p className="mt-2 text-sm leading-relaxed text-ink-dark/80">
             Hubungi narahubung resmi kami untuk menanyakan ketersediaan kuota, rincian fasilitas,

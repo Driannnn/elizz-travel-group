@@ -80,13 +80,13 @@ export default async function PackageDetailPage({ params }: PackagePageProps) {
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           {/* Left Detailed Column */}
           <div className="space-y-10 lg:col-span-8">
-            <div className="overflow-hidden rounded-2xl border border-emerald-deep/15">
+            <div className="overflow-hidden rounded-2xl border border-emerald-deep/15 bg-surface-offwhite">
               <img
                 src={pkg.image}
                 alt={pkg.imageAlt}
                 width={pkg.imageWidth}
                 height={pkg.imageHeight}
-                className="aspect-[16/9] w-full object-cover"
+                className="mx-auto max-h-[760px] w-full object-contain"
               />
             </div>
 

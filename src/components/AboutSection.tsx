@@ -16,7 +16,7 @@ export function AboutSection() {
     <section
       id="tentang-kami"
       aria-labelledby="about-heading"
-      className="bg-surface-offwhite py-16 sm:py-24"
+      className="bg-surface-white py-16 sm:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-14">
@@ -39,7 +39,7 @@ export function AboutSection() {
             {/* Interactive Tab Selector for Profile, Vision & Mission, Values */}
             <div
               role="tablist"
-              aria-label="Informasi perusahaan ELIZZ TRAVEL GROUP"
+              aria-label="Informasi perusahaan EL IZZ TRAVEL GROUP"
               className="mt-8 flex flex-wrap gap-2 border-b border-emerald-deep/15 pb-3"
             >
               {(
@@ -60,7 +60,7 @@ export function AboutSection() {
                     className={`min-h-[44px] rounded-lg px-4 py-2 text-sm font-semibold transition-colors ${
                       selected
                         ? "bg-emerald-deep text-white"
-                        : "bg-white text-emerald-deep hover:bg-emerald-soft/60"
+                        : "bg-surface-offwhite text-emerald-deep hover:bg-emerald-soft/60"
                     }`}
                   >
                     {tab.label}
@@ -76,7 +76,7 @@ export function AboutSection() {
                     {ABOUT_CONTENT.extendedProfile}
                   </p>
                   <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                    <div className="rounded-lg border border-emerald-deep/15 bg-white p-4">
+                    <div className="rounded-lg border border-emerald-deep/15 bg-surface-offwhite p-4">
                       <p className="text-xs font-semibold text-gold-ink uppercase">
                         Pembimbing Ibadah Utama
                       </p>
@@ -87,7 +87,7 @@ export function AboutSection() {
                         {COMPANY_INFO.leadGuide.credential}
                       </p>
                     </div>
-                    <div className="rounded-lg border border-emerald-deep/15 bg-white p-4">
+                    <div className="rounded-lg border border-emerald-deep/15 bg-surface-offwhite p-4">
                       <p className="text-xs font-semibold text-gold-ink uppercase">
                         Kantor Operasional
                       </p>
@@ -102,7 +102,7 @@ export function AboutSection() {
 
               {activeTab === "visi-misi" && (
                 <div className="space-y-5">
-                  <div className="rounded-lg border border-gold-accent/35 bg-white p-4">
+                  <div className="rounded-lg border border-gold-accent/35 bg-surface-offwhite p-4">
                     <h3 className="text-sm font-bold text-emerald-deep uppercase">Visi Kami</h3>
                     <p className="mt-1.5 text-sm leading-relaxed text-ink-dark/90">
                       {ABOUT_CONTENT.vision}
@@ -130,7 +130,7 @@ export function AboutSection() {
                   {ABOUT_CONTENT.values.map((val) => (
                     <div
                       key={val.name}
-                      className="rounded-lg border border-emerald-deep/15 bg-white p-4"
+                      className="rounded-lg border border-emerald-deep/15 bg-surface-offwhite p-4"
                     >
                       <h3 className="font-display text-xl font-bold text-emerald-deep">
                         {val.name}
@@ -153,7 +153,7 @@ export function AboutSection() {
                 {COMPANY_INFO.accreditations.map((item) => (
                   <span
                     key={item}
-                    className="inline-flex items-center gap-1.5 rounded-md border border-emerald-deep/20 bg-white px-3 py-1.5 text-xs font-semibold text-emerald-deep"
+                    className="inline-flex items-center gap-1.5 rounded-md border border-emerald-deep/20 bg-surface-offwhite px-3 py-1.5 text-xs font-semibold text-emerald-deep"
                   >
                     <Award className="h-3.5 w-3.5 text-gold-ink" aria-hidden="true" />
                     <span>{item}</span>
@@ -177,7 +177,7 @@ export function AboutSection() {
                 />
               </div>
 
-              <div className="mt-4 rounded-xl border border-emerald-deep/15 bg-white p-5">
+              <div className="mt-4 rounded-xl border border-emerald-deep/15 bg-surface-offwhite p-5">
                 <p className="text-xs font-bold tracking-wider text-gold-ink uppercase">
                   Fokus Layanan Eksklusif
                 </p>

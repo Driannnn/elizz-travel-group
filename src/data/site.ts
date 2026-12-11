@@ -36,10 +36,10 @@ export interface TestimonialSlot {
 
 export const NAV_ITEMS: NavItem[] = [
   { label: "Beranda", href: "/#beranda" },
-  { label: "Tentang Kami", href: "/#tentang-kami" },
   { label: "Paket Umroh", href: "/#paket-umroh" },
   { label: "Galeri", href: "/#galeri" },
   { label: "Artikel", href: "/#artikel" },
+  { label: "Tentang Kami", href: "/#tentang-kami" },
   { label: "Kontak Kami", href: "/#kontak" },
 ];
 
@@ -94,9 +94,9 @@ export const HERO_HIGHLIGHTS = [
 ] as const;
 
 export const ABOUT_CONTENT = {
-  title: "Mengenal ELIZZ TRAVEL GROUP",
+  title: "Mengenal EL IZZ TRAVEL GROUP",
   description:
-    "ELIZZ TRAVEL GROUP hadir sebagai mitra perjalanan ibadah Umroh yang mengutamakan kenyamanan, pelayanan, dan pendampingan jamaah. Kami berkomitmen membantu setiap jamaah menjalankan ibadah di Tanah Suci dengan lebih tenang, terarah, dan berkesan.",
+    "EL IZZ TRAVEL GROUP hadir sebagai mitra perjalanan ibadah Umroh yang mengutamakan kenyamanan, pelayanan, dan pendampingan jamaah. Kami berkomitmen membantu setiap jamaah menjalankan ibadah di Tanah Suci dengan lebih tenang, terarah, dan berkesan.",
   extendedProfile:
     "Berpusat di Magetan, Jawa Timur di bawah naungan resmi PT. EL IZZ TRAVEL GROUP, seluruh program kami difokuskan secara khusus untuk pelayanan perjalanan ibadah Umroh. Setiap keberangkatan dirancang agar jamaah dapat memusatkan hati pada ibadah, sementara urusan teknis perjalanan ditangani secara tertib dan transparan.",
   vision:
@@ -185,7 +185,7 @@ export const TESTIMONIAL_SLOTS: TestimonialSlot[] = [
     originCity: "[Kota Asal Jamaah]",
     programTag: "Program Umroh Syawwal / Reguler",
     quote:
-      "[Placeholder Testimoni Resmi] Ruang ini disiapkan untuk menampilkan kesan nyata jamaah ELIZZ TRAVEL GROUP mengenai bimbingan manasik, ketenangan ibadah di Masjidil Haram serta Masjid Nabawi, dan koordinasi pembimbing di lapangan.",
+      "[Placeholder Testimoni Resmi] Ruang ini disiapkan untuk menampilkan kesan nyata jamaah EL IZZ TRAVEL GROUP mengenai bimbingan manasik, ketenangan ibadah di Masjidil Haram serta Masjid Nabawi, dan koordinasi pembimbing di lapangan.",
     avatarInitials: "J1",
   },
   {

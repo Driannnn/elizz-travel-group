@@ -7,7 +7,7 @@ import { COMPANY_INFO, buildWhatsAppUrl } from "@/lib/whatsapp";
 export const metadata: Metadata = {
   title: "Tentang Kami",
   description:
-    "Mengenal PT. EL IZZ TRAVEL GROUP (ELIZZ TRAVEL GROUP), biro perjalanan khusus Umroh yang amanah, profesional, dan sesuai tuntunan Al-Qur'an dan As-Sunnah.",
+    "Mengenal PT. EL IZZ TRAVEL GROUP (EL IZZ TRAVEL GROUP), biro perjalanan khusus Umroh yang amanah, profesional, dan sesuai tuntunan Al-Qur'an dan As-Sunnah.",
 };
 
 export default function TentangKamiPage() {

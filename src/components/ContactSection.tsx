@@ -234,12 +234,11 @@ export function ContactSection() {
                     className="mt-1.5 min-h-[44px] w-full rounded-lg border border-emerald-deep/25 bg-surface-offwhite px-3.5 py-2 text-sm text-ink-dark focus:border-emerald-primary"
                   >
                     <option value="Umroh Syawwal 2027 (10 Hari - Rp 24,5 Jt)">
-                      Umroh Syawwal 2027 (10 Hari - Rp 24,5 Jt) [Paket Resmi]
+                      Umroh Syawwal 2027 (10 Hari - Rp 24,5 Jt)
                     </option>
-                    <option value="Umroh Reguler">Kategori Umroh Reguler</option>
-                    <option value="Umroh Plus">Kategori Umroh Plus</option>
-                    <option value="Umroh Ramadhan">Kategori Umroh Ramadhan</option>
-                    <option value="Umroh VIP">Kategori Umroh VIP</option>
+                    <option value="Umroh Awal Ramadhan 2027 / 1448H (12 Hari - Rp 33,7 Jt)">
+                      Umroh Awal Ramadhan 2027 / 1448H (12 Hari - Rp 33,7 Jt)
+                    </option>
                   </select>
                 </div>
 

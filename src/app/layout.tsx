@@ -27,13 +27,13 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: {
-    default: "ELIZZ TRAVEL GROUP | Biro Perjalanan Khusus Umroh Amanah & Terpercaya",
-    template: "%s | ELIZZ TRAVEL GROUP",
+    default: "EL IZZ TRAVEL GROUP | Biro Perjalanan Khusus Umroh Amanah & Terpercaya",
+    template: "%s | EL IZZ TRAVEL GROUP",
   },
   description:
     "PT. EL IZZ TRAVEL GROUP menyediakan layanan perjalanan ibadah Umroh yang amanah, terencana, dan sesuai tuntunan Al-Qur'an dan As-Sunnah bersama pembimbing berpengalaman.",
   keywords: [
-    "ELIZZ TRAVEL GROUP",
+    "EL IZZ TRAVEL GROUP",
     "PT EL IZZ TRAVEL GROUP",
     "Travel Umroh Magetan",
     "Paket Umroh Syawwal 2027",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     "Biro Perjalanan Umroh Jawa Timur",
   ],
   openGraph: {
-    title: "ELIZZ TRAVEL GROUP | Perjalanan Suci Menuju Baitullah",
+    title: "EL IZZ TRAVEL GROUP | Perjalanan Suci Menuju Baitullah",
     description:
       "Layanan khusus perjalanan ibadah Umroh dengan pendampingan jamaah, pembimbing berpengalaman, dan fasilitas terencana.",
     type: "website",

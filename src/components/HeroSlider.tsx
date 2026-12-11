@@ -46,7 +46,7 @@ export function HeroSlider() {
   return (
     <section
       id="beranda"
-      aria-label="Sorotan utama perjalanan suci Umroh ELIZZ TRAVEL GROUP"
+      aria-label="Sorotan utama perjalanan suci Umroh EL IZZ TRAVEL GROUP"
       className="relative w-full overflow-hidden bg-emerald-deep text-white"
     >
       {/* Background Image Slides */}
@@ -107,7 +107,7 @@ export function HeroSlider() {
             </div>
 
             <h1 className="font-display text-3xl leading-[1.15] font-bold text-white sm:text-5xl lg:text-[3.4rem]">
-              Perjalanan Suci Menuju Baitullah Bersama ELIZZ TRAVEL GROUP
+              Perjalanan Suci Menuju Baitullah Bersama EL IZZ TRAVEL GROUP
             </h1>
 
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/90 sm:text-lg">

@@ -37,7 +37,7 @@ export function CtaBanner() {
           Sudah Siap Menjadi Tamu Allah?
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-white/90 sm:text-lg">
-          Wujudkan niat suci Anda untuk beribadah ke Tanah Suci bersama ELIZZ TRAVEL GROUP.
+          Wujudkan niat suci Anda untuk beribadah ke Tanah Suci bersama EL IZZ TRAVEL GROUP.
         </p>
 
         <div className="mt-8 flex flex-wrap items-center justify-center gap-4">

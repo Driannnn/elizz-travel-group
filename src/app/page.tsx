@@ -12,13 +12,13 @@ export default function HomePage() {
   return (
     <>
       <HeroSlider />
-      <AboutSection />
       <PackagesSection />
       <WhyChooseSection />
       <GallerySection />
       <TestimonialSection />
       <ArticlesSection />
       <CtaBanner />
+      <AboutSection />
       <ContactSection />
     </>
   );

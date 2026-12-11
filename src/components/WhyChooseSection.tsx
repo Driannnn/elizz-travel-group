@@ -38,7 +38,7 @@ export function WhyChooseSection() {
             id="why-choose-heading"
             className="mt-2 font-display text-3xl font-bold text-emerald-deep sm:text-4xl lg:text-[2.75rem]"
           >
-            Mengapa Memilih ELIZZ TRAVEL GROUP?
+            Mengapa Memilih EL IZZ TRAVEL GROUP?
           </h2>
         </MotionReveal>
 

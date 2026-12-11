@@ -34,7 +34,7 @@ export function TestimonialSection() {
               id="testimonials-heading"
               className="mt-2 font-display text-3xl font-bold text-emerald-deep sm:text-4xl lg:text-[2.75rem]"
             >
-              Pengalaman Jamaah ELIZZ TRAVEL GROUP
+              Pengalaman Jamaah EL IZZ TRAVEL GROUP
             </h2>
           </div>
 
@@ -115,7 +115,7 @@ export function TestimonialSection() {
 
                 <a
                   href={buildWhatsAppUrl(
-                    "Assalamu'alaikum admin ELIZZ TRAVEL GROUP, saya alumni jamaah ingin membagikan testimoni resmi perjalanan Umroh."
+                    "Assalamu'alaikum admin EL IZZ TRAVEL GROUP, saya alumni jamaah ingin membagikan testimoni resmi perjalanan Umroh."
                   )}
                   target="_blank"
                   rel="noopener noreferrer"

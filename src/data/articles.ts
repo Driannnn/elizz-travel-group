@@ -70,7 +70,7 @@ export const UMRAH_ARTICLES: UmrahArticle[] = [
       {
         heading: "Menata Perlengkapan Koper dan Tas Kabin",
         paragraphs: [
-          "Paket perjalanan resmi ELIZZ TRAVEL GROUP telah menyertakan perlengkapan utama seperti koper, kain dan sabuk ihram, seragam batik, rompi, cover paspor, serta name tag. Jamaah tinggal melengkapi kebutuhan pakaian harian yang menyerap keringat serta alas kaki yang ringan dilepas-pasang.",
+          "Paket perjalanan resmi EL IZZ TRAVEL GROUP telah menyertakan perlengkapan utama seperti koper, kain dan sabuk ihram, seragam batik, rompi, cover paspor, serta name tag. Jamaah tinggal melengkapi kebutuhan pakaian harian yang menyerap keringat serta alas kaki yang ringan dilepas-pasang.",
         ],
         bullets: [
           "Siapkan sandal yang nyaman dan kantong sandal kecil untuk dibawa masuk ke area masjid.",
@@ -179,7 +179,7 @@ export const UMRAH_ARTICLES: UmrahArticle[] = [
       {
         heading: "Tentang Pendaftaran Tasrih Roudhoh",
         paragraphs: [
-          "Izin masuk kawasan Roudhoh di Masjid Nabawi kini diatur melalui aplikasi resmi Nusuk oleh otoritas Saudi. Pada layanan ELIZZ TRAVEL GROUP, jamaah mendaftar Tasrih Roudhoh secara mandiri melalui ponsel masing-masing, dan tim travel akan membantu memandu prosesnya langkah demi langkah.",
+          "Izin masuk kawasan Roudhoh di Masjid Nabawi kini diatur melalui aplikasi resmi Nusuk oleh otoritas Saudi. Pada layanan EL IZZ TRAVEL GROUP, jamaah mendaftar Tasrih Roudhoh secara mandiri melalui ponsel masing-masing, dan tim travel akan membantu memandu prosesnya langkah demi langkah.",
         ],
       },
     ],
