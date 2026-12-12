@@ -27,6 +27,7 @@ import {
 import {
   SupabaseHttpError,
   refreshAuthSession,
+  setRuntimeSupabaseConfig,
   signInWithPassword,
   uploadPackageImage,
   type SupabaseSession,
@@ -192,6 +193,7 @@ interface AdminPackagesClientProps {
   initialSource: "supabase" | "fallback";
   initialErrorCode?: string;
   initialErrorMessage?: string;
+  runtimeSupabaseConfig?: { url: string; key: string } | null;
 }
 
 export function AdminPackagesClient({
@@ -199,7 +201,9 @@ export function AdminPackagesClient({
   initialSource,
   initialErrorCode,
   initialErrorMessage,
+  runtimeSupabaseConfig = null,
 }: AdminPackagesClientProps) {
+  setRuntimeSupabaseConfig(runtimeSupabaseConfig);
   const router = useRouter();
 
   const [session, setSession] = useState<SupabaseSession | null>(null);
@@ -470,20 +474,51 @@ export function AdminPackagesClient({
           </div>
         </div>
 
-        {/* Database Setup Notice when table is missing */}
+        {/* Database Setup Notice when config/table is missing */}
         {dbSource === "fallback" && (
           <div className="mt-6 rounded-xl border border-gold-accent/60 bg-white p-5">
             <div className="flex items-start gap-3">
               <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-gold-ink" aria-hidden="true" />
               <div className="text-sm leading-relaxed text-ink-dark/90">
-                <p className="font-bold text-emerald-deep">
-                  Tabel `public.packages` belum dibuat di Supabase ({dbErrorCode || "FALLBACK"})
-                </p>
-                <p className="mt-1">
-                  Website masih menampilkan data cadangan lokal. Agar CRUD tersimpan ke database,
-                  buka <strong>Supabase Dashboard / SQL Editor</strong> lalu jalankan seluruh isi
-                  file <code className="rounded bg-surface-offwhite px-1.5 py-0.5">supabase/schema.sql</code>.
-                </p>
+                {dbErrorCode === "MISSING_CONFIG" ? (
+                  <>
+                    <p className="font-bold text-emerald-deep">
+                      Environment Variable Supabase belum terbaca pada deployment ini (MISSING_CONFIG)
+                    </p>
+                    <p className="mt-1">
+                      Pastikan{" "}
+                      <code className="rounded bg-surface-offwhite px-1.5 py-0.5">
+                        NEXT_PUBLIC_SUPABASE_URL
+                      </code>{" "}
+                      dan{" "}
+                      <code className="rounded bg-surface-offwhite px-1.5 py-0.5">
+                        NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
+                      </code>{" "}
+                      (atau{" "}
+                      <code className="rounded bg-surface-offwhite px-1.5 py-0.5">
+                        NEXT_PUBLIC_SUPABASE_ANON_KEY
+                      </code>
+                      ) dicentang untuk <strong>Production</strong> di{" "}
+                      <strong>Vercel Settings / Environment Variables</strong>, lalu lakukan{" "}
+                      <strong>Redeploy</strong> agar build terbaru membacanya.
+                    </p>
+                  </>
+                ) : (
+                  <>
+                    <p className="font-bold text-emerald-deep">
+                      Tabel `public.packages` belum siap di Supabase ({dbErrorCode || "FALLBACK"})
+                    </p>
+                    <p className="mt-1">
+                      Website masih menampilkan data cadangan lokal. Agar CRUD tersimpan ke database,
+                      buka <strong>Supabase Dashboard / SQL Editor</strong> lalu jalankan seluruh
+                      isi file{" "}
+                      <code className="rounded bg-surface-offwhite px-1.5 py-0.5">
+                        supabase/schema.sql
+                      </code>
+                      .
+                    </p>
+                  </>
+                )}
                 {dbErrorMessage && (
                   <p className="mt-1 text-xs text-ink-dark/65">Detail: {dbErrorMessage}</p>
                 )}

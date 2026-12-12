@@ -20,11 +20,34 @@ export class SupabaseHttpError extends Error {
   }
 }
 
+let runtimeConfig: { url: string; key: string } | null = null;
+
+function cleanEnv(value: string | undefined): string | undefined {
+  if (!value) return undefined;
+  const trimmed = value.trim().replace(/^["']|["']$/g, "");
+  return trimmed || undefined;
+}
+
+export function setRuntimeSupabaseConfig(cfg: { url: string; key: string } | null): void {
+  if (cfg?.url && cfg?.key) {
+    runtimeConfig = cfg;
+  }
+}
+
 export function getSupabaseConfig(): { url: string; key: string } | null {
-  const url = process.env.NEXT_PUBLIC_SUPABASE_URL?.trim().replace(/\/+$/, "");
-  const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY?.trim();
+  const url =
+    cleanEnv(process.env.NEXT_PUBLIC_SUPABASE_URL) ||
+    cleanEnv(process.env.SUPABASE_URL) ||
+    runtimeConfig?.url;
+  const key =
+    cleanEnv(process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY) ||
+    cleanEnv(process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY) ||
+    cleanEnv(process.env.SUPABASE_PUBLISHABLE_KEY) ||
+    cleanEnv(process.env.SUPABASE_ANON_KEY) ||
+    runtimeConfig?.key;
+
   if (!url || !key) return null;
-  return { url, key };
+  return { url: url.replace(/\/+$/, ""), key };
 }
 
 async function parseErrorResponse(res: Response): Promise<SupabaseHttpError> {
