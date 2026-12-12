@@ -78,11 +78,11 @@ export const HERO_SLIDES: HeroSlide[] = [
     id: "panorama-makkah-doa",
     title: "Pemandangan Makkah dan Madinah",
     location: "Tanah Suci",
-    caption: "Momen munajat penuh ketenangan menghadap Baitullah bersama pembimbing berpengalaman.",
-    image: "/images/photos/makkah-pilgrim.jpg",
-    width: 1600,
-    height: 1200,
-    alt: "Jamaah menengadahkan tangan berdoa menghadap Ka'bah dan panorama kota Makkah",
+    caption: "Suasana khusyuk di Masjidil Haram dan Tanah Suci bersama pembimbing berpengalaman.",
+    image: "/images/photos/makkah-panorama.jpg",
+    width: 1280,
+    height: 960,
+    alt: "Panorama Masjidil Haram dan Ka'bah di Makkah pada malam hari",
   },
 ];
 

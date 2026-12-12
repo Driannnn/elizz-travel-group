@@ -1,9 +1,12 @@
 import type { MetadataRoute } from "next";
-import { UMRAH_PACKAGES } from "@/data/packages";
+import { fetchPackages } from "@/lib/packages-repo";
 import { UMRAH_ARTICLES } from "@/data/articles";
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export const dynamic = "force-dynamic";
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = "https://elizztravelgroup.com";
+  const packages = await fetchPackages();
 
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: baseUrl, lastModified: new Date(), changeFrequency: "weekly", priority: 1 },
@@ -15,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  const packageRoutes: MetadataRoute.Sitemap = UMRAH_PACKAGES.map((pkg) => ({
+  const packageRoutes: MetadataRoute.Sitemap = packages.map((pkg) => ({
     url: `${baseUrl}/paket/${pkg.slug}`,
     lastModified: new Date(),
     changeFrequency: "weekly",

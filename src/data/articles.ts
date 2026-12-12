@@ -128,10 +128,10 @@ export const UMRAH_ARTICLES: UmrahArticle[] = [
     readTime: "4 menit baca",
     excerpt:
       "Menjaga stamina di tengah perbedaan iklim Arab Saudi agar ibadah wajib, sunnah, dan agenda ziarah berlangsung bugar.",
-    image: "/images/photos/makkah-pilgrim.jpg",
-    imageWidth: 1600,
-    imageHeight: 1200,
-    imageAlt: "Jamaah beribadah di lantai atas Masjidil Haram dalam kondisi bugar",
+    image: "/images/photos/madinah-umbrellas-wide.jpg",
+    imageWidth: 1280,
+    imageHeight: 960,
+    imageAlt: "Payung pelataran Masjid Nabawi Madinah yang memberi keteduhan bagi jamaah",
     sections: [
       {
         heading: "Adaptasi Iklim Kering dan Hidrasi Teratur",

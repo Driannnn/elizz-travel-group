@@ -168,10 +168,10 @@ export function AboutSection() {
             <div className="relative">
               <div className="overflow-hidden rounded-2xl border-2 border-gold-accent/45 bg-emerald-deep p-2 shadow-lg">
                 <img
-                  src="/images/photos/makkah-pilgrim.jpg"
-                  alt="Jamaah berdoa menghadap Ka'bah di Masjidil Haram"
-                  width={1600}
-                  height={1200}
+                  src="/images/photos/madinah-greendome.jpg"
+                  alt="Kubah Hijau dan menara Masjid Nabawi di Kota Madinah"
+                  width={1500}
+                  height={2250}
                   loading="lazy"
                   className="aspect-[4/5] w-full rounded-xl object-cover object-center"
                 />

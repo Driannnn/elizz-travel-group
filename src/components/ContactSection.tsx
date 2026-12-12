@@ -2,13 +2,26 @@
 
 import { useState, type FormEvent } from "react";
 import { MapPin, Phone, MessageCircle, Landmark, CheckCircle2, AlertCircle } from "lucide-react";
+import type { UmrahPackage } from "@/data/packages";
 import { COMPANY_INFO, buildWhatsAppUrl } from "@/lib/whatsapp";
 import { MotionReveal } from "./MotionReveal";
 
-export function ContactSection() {
+interface ContactSectionProps {
+  packages?: UmrahPackage[];
+}
+
+export function ContactSection({ packages = [] }: ContactSectionProps) {
+  const packageOptions =
+    packages.length > 0
+      ? packages.map((pkg) => `${pkg.name} (${pkg.duration} - ${pkg.priceDisplay})`)
+      : [
+          "Umroh Syawwal 2027 (10 Hari - Rp 24,5 Jt)",
+          "Umroh Awal Ramadhan 2027 / 1448H (12 Hari - Rp 33,7 Jt)",
+        ];
+
   const [name, setName] = useState("");
   const [whatsapp, setWhatsapp] = useState("");
-  const [packageChoice, setPackageChoice] = useState("Umroh Syawwal 2027 (10 Hari - Rp 24,5 Jt)");
+  const [packageChoice, setPackageChoice] = useState(packageOptions[0]);
   const [message, setMessage] = useState("");
   const [status, setStatus] = useState<"idle" | "error" | "submitting" | "success">("idle");
   const [errorText, setErrorText] = useState("");
@@ -233,12 +246,11 @@ export function ContactSection() {
                     onChange={(e) => setPackageChoice(e.target.value)}
                     className="mt-1.5 min-h-[44px] w-full rounded-lg border border-emerald-deep/25 bg-surface-offwhite px-3.5 py-2 text-sm text-ink-dark focus:border-emerald-primary"
                   >
-                    <option value="Umroh Syawwal 2027 (10 Hari - Rp 24,5 Jt)">
-                      Umroh Syawwal 2027 (10 Hari - Rp 24,5 Jt)
-                    </option>
-                    <option value="Umroh Awal Ramadhan 2027 / 1448H (12 Hari - Rp 33,7 Jt)">
-                      Umroh Awal Ramadhan 2027 / 1448H (12 Hari - Rp 33,7 Jt)
-                    </option>
+                    {packageOptions.map((option) => (
+                      <option key={option} value={option}>
+                        {option}
+                      </option>
+                    ))}
                   </select>
                 </div>
 

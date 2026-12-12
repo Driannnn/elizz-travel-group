@@ -40,7 +40,16 @@ cd elizz-travel-group
 npm install
 ```
 
-### Langkah 3 — Jalankan Server Development
+### Langkah 3 — Siapkan Database Supabase & Environment Variable
+
+1. Salin `.env.example` menjadi `.env.local`, lalu isi:
+   - `NEXT_PUBLIC_SUPABASE_URL`
+   - `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`
+2. Buka **Supabase Dashboard / SQL Editor**, lalu jalankan isi file [`supabase/schema.sql`](supabase/schema.sql) (membuat tabel `public.packages`, RLS policy, bucket storage `package-images`, serta 2 paket awal).
+3. Buka **Supabase Dashboard / Authentication / Users / Add user** untuk membuat akun login admin (aktifkan *Auto Confirm User*).
+4. Setelah berjalan, buka `/admin` di browser untuk login dan mengelola paket (Tambah, Edit, Hapus, Upload Pamflet).
+
+### Langkah 4 — Jalankan Server Development
 
 ```bash
 npm run dev
@@ -48,7 +57,7 @@ npm run dev
 
 Buka browser dan akses [`http://localhost:3000`](http://localhost:3000). Halaman akan otomatis reload saat kode diubah.
 
-### Langkah 4 — Cek Tipe, Lint, dan Build Production
+### Langkah 5 — Cek Tipe, Lint, dan Build Production
 
 Sebelum melakukan commit atau deploy, jalankan pengecekan berikut:
 
@@ -150,7 +159,7 @@ git push origin main
 1. Login ke [vercel.com](https://vercel.com) menggunakan akun GitHub.
 2. Klik **Add New... → Project**.
 3. Pilih repository **`Driannnn/elizz-travel-group`**.
-4. Biarkan pengaturan default Next.js (*Build Command*: `npm run build`, *Output Directory*: `.next`). Tidak ada environment variable wajib yang perlu diisi.
+4. Tambahkan Environment Variables: `NEXT_PUBLIC_SUPABASE_URL` dan `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.
 5. Klik **Deploy**. Setiap `git push` ke branch `main` setelahnya akan otomatis men-deploy versi terbaru.
 
 ### Opsi B — Self-Hosting (VPS / Node.js)

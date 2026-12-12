@@ -11,20 +11,33 @@ import {
   MessageCircle,
   Info,
 } from "lucide-react";
-import { PACKAGE_CATEGORIES, UMRAH_PACKAGES, type PackageCategory } from "@/data/packages";
+import { UMRAH_PACKAGES, type PackageCategory, type UmrahPackage } from "@/data/packages";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
 import { MotionReveal } from "./MotionReveal";
 
-export function PackagesSection() {
+interface PackagesSectionProps {
+  packages?: UmrahPackage[];
+}
+
+export function PackagesSection({ packages = UMRAH_PACKAGES }: PackagesSectionProps) {
   const [selectedCategory, setSelectedCategory] = useState<"Semua Paket" | PackageCategory>(
     "Semua Paket"
   );
   const [activePamphletBySlug, setActivePamphletBySlug] = useState<Record<string, number>>({});
 
+  const categories: Array<"Semua Paket" | PackageCategory> = [
+    "Semua Paket",
+    ...Array.from(new Set(packages.map((pkg) => pkg.category))),
+  ];
+
+  const activeCategory = categories.includes(selectedCategory)
+    ? selectedCategory
+    : "Semua Paket";
+
   const filteredPackages =
-    selectedCategory === "Semua Paket"
-      ? UMRAH_PACKAGES
-      : UMRAH_PACKAGES.filter((pkg) => pkg.category === selectedCategory);
+    activeCategory === "Semua Paket"
+      ? packages
+      : packages.filter((pkg) => pkg.category === activeCategory);
 
   return (
     <section
@@ -55,8 +68,8 @@ export function PackagesSection() {
             aria-label="Filter kategori paket Umroh"
             className="flex flex-wrap gap-2"
           >
-            {PACKAGE_CATEGORIES.map((category) => {
-              const active = selectedCategory === category;
+            {categories.map((category) => {
+              const active = activeCategory === category;
               return (
                 <button
                   key={category}
@@ -81,18 +94,24 @@ export function PackagesSection() {
         {filteredPackages.length === 0 ? (
           <div className="mt-10 rounded-xl border border-emerald-deep/15 bg-surface-offwhite p-10 text-center">
             <p className="font-display text-2xl font-bold text-emerald-deep">
-              Belum ada paket tersedia untuk kategori {selectedCategory}
+              {packages.length === 0
+                ? "Belum ada paket Umroh yang dipublikasikan"
+                : `Belum ada paket tersedia untuk kategori ${activeCategory}`}
             </p>
             <p className="mt-2 text-sm text-ink-dark/80">
-              Silakan tampilkan semua kategori atau hubungi admin untuk jadwal terbaru.
+              {packages.length === 0
+                ? "Tambahkan paket melalui halaman admin atau hubungi kami via WhatsApp untuk jadwal terbaru."
+                : "Silakan tampilkan semua kategori atau hubungi admin untuk jadwal terbaru."}
             </p>
-            <button
-              type="button"
-              onClick={() => setSelectedCategory("Semua Paket")}
-              className="mt-5 inline-flex min-h-[44px] items-center rounded-lg bg-emerald-deep px-5 py-2.5 text-sm font-semibold text-white hover:bg-emerald-forest"
-            >
-              Tampilkan Semua Paket
-            </button>
+            {activeCategory !== "Semua Paket" && (
+              <button
+                type="button"
+                onClick={() => setSelectedCategory("Semua Paket")}
+                className="mt-5 inline-flex min-h-[44px] items-center rounded-lg bg-emerald-deep px-5 py-2.5 text-sm font-semibold text-white hover:bg-emerald-forest"
+              >
+                Tampilkan Semua Paket
+              </button>
+            )}
           </div>
         ) : (
           <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2">
@@ -277,9 +296,7 @@ export function PackagesSection() {
           <Info className="mt-0.5 h-4 w-4 shrink-0 text-emerald-primary" aria-hidden="true" />
           <p>
             Keterangan harga, kuota, hotel, maskapai, dan rincian fasilitas mengacu pada pamflet
-            resmi <strong className="text-emerald-deep">Umroh Syawwal 2027</strong> dan{" "}
-            <strong className="text-emerald-deep">Umroh Awal Ramadhan 2027 / 1448H</strong> PT. EL
-            IZZ TRAVEL GROUP.
+            resmi yang dipublikasikan PT. EL IZZ TRAVEL GROUP.
           </p>
         </div>
       </div>

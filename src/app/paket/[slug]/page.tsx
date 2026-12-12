@@ -15,20 +15,18 @@ import {
   MessageCircle,
   Landmark,
 } from "lucide-react";
-import { UMRAH_PACKAGES } from "@/data/packages";
+import { fetchPackageBySlug } from "@/lib/packages-repo";
 import { COMPANY_INFO, buildWhatsAppUrl } from "@/lib/whatsapp";
+
+export const dynamic = "force-dynamic";
 
 interface PackagePageProps {
   params: Promise<{ slug: string }>;
 }
 
-export async function generateStaticParams() {
-  return UMRAH_PACKAGES.map((pkg) => ({ slug: pkg.slug }));
-}
-
 export async function generateMetadata({ params }: PackagePageProps): Promise<Metadata> {
   const { slug } = await params;
-  const pkg = UMRAH_PACKAGES.find((item) => item.slug === slug);
+  const pkg = await fetchPackageBySlug(slug);
   if (!pkg) {
     return { title: "Paket Tidak Ditemukan" };
   }
@@ -40,7 +38,7 @@ export async function generateMetadata({ params }: PackagePageProps): Promise<Me
 
 export default async function PackageDetailPage({ params }: PackagePageProps) {
   const { slug } = await params;
-  const pkg = UMRAH_PACKAGES.find((item) => item.slug === slug);
+  const pkg = await fetchPackageBySlug(slug);
 
   if (!pkg) {
     notFound();

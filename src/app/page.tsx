@@ -7,19 +7,24 @@ import { TestimonialSection } from "@/components/TestimonialSection";
 import { ArticlesSection } from "@/components/ArticlesSection";
 import { CtaBanner } from "@/components/CtaBanner";
 import { ContactSection } from "@/components/ContactSection";
+import { fetchPackages } from "@/lib/packages-repo";
 
-export default function HomePage() {
+export const dynamic = "force-dynamic";
+
+export default async function HomePage() {
+  const packages = await fetchPackages();
+
   return (
     <>
       <HeroSlider />
-      <PackagesSection />
+      <PackagesSection packages={packages} />
       <WhyChooseSection />
       <GallerySection />
       <TestimonialSection />
       <ArticlesSection />
       <CtaBanner />
       <AboutSection />
-      <ContactSection />
+      <ContactSection packages={packages} />
     </>
   );
 }
