@@ -151,7 +151,7 @@ export function ContactSection({ packages = [] }: ContactSectionProps) {
               </h3>
               <p className="mt-1 text-sm text-ink-dark/75">
                 Setelah mengisi data di bawah, pesan konsultasi Anda siap langsung dikirim ke
-                WhatsApp resmi Adhitya Wahyu.
+                WhatsApp resmi {COMPANY_INFO.contactPerson}.
               </p>
 
               <form onSubmit={handleSubmit} noValidate className="mt-6 space-y-5">

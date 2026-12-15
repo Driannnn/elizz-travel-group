@@ -174,6 +174,6 @@ git push origin main
 
 - **Perusahaan**: PT. EL IZZ TRAVEL GROUP
 - **Alamat Kantor**: Perum Tawanganom Permai Blok L 19 RT 07 RW 06, Magetan, Jawa Timur
-- **Narahubung**: Adhitya Wahyu (`0812 3094 1376`)
+- **Narahubung**: Abu Hamzah Izza (`0857 3358 2399`)
 - **Rekening Resmi**: BSI (Bank Syariah Indonesia) `7360442197` a.n. `PT EL IZZ TRAVEL GROUP`
 - **Media Sosial**: `@elizztravelgroup` (Instagram, Facebook, YouTube)

@@ -6,7 +6,7 @@
 - **Character**: Amanah, profesional, religius sesuai tuntunan Al-Qur'an dan As-Sunnah, elegan, dan terpercaya.
 - **Official Verified Workspace Assets**:
   - Logo: `public/images/brand/logo-elizz.png` (asli dari `logo baruu.png`)
-  - Official Pamphlets: `Umroh Syawwal 2027` (`10 Hari`, `Rp 24,5 Jt`, `DP mulai 6 Juta`, `35 Kuota`, pembimbing `Ustadz Abu Soleh Muslih`, hotel `Maater Al Jiwar` Makkah & `Jauhar Arrosyid` Madinah, maskapai `IndiGo`, rekening resmi `BSI 7360442197`, alamat `Perum Tawanganom Permai Blok L 19 RT 07 RW 06 Magetan, Jawa Timur`, kontak `Adhitya Wahyu 0812 3094 1376`, `@elizztravelgroup`).
+  - Official Pamphlets: `Umroh Syawwal 2027` (`10 Hari`, `Rp 24,5 Jt`, `DP mulai 6 Juta`, `35 Kuota`, pembimbing `Ustadz Abu Soleh Muslih`, hotel `Maater Al Jiwar` Makkah & `Jauhar Arrosyid` Madinah, maskapai `IndiGo`, rekening resmi `BSI 7360442197`, alamat `Perum Tawanganom Permai Blok L 19 RT 07 RW 06 Magetan, Jawa Timur`, kontak `Abu Hamzah Izza 0857 3358 2399`, `@elizztravelgroup`).
 
 ## 2. Design Read & Dials
 Reading this as: **Official Umrah travel flagship portal** for **Indonesian prospective Umrah pilgrims and families**, in an **editorial Islamic emerald-and-gold architectural style**.
