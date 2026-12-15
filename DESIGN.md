@@ -20,7 +20,7 @@ Dial: ENERGY 2 / RHYTHM 3 / MOTION 2
   3. Tentang Kami asimetris (narasi + profil visual Masjidil Haram & legalitas pamflet)
   4. Paket Umroh dengan filter kategori, kartu resmi Syawwal 2027 sebagai sorotan utama, dan paket simulasi berlabel jujur
   5. Mengapa Memilih Kami (2 pilar utama bertingkat + 4 daftar terstruktur, bukan 6 kartu identik)
-  6. Galeri perjalanan masonry grid dengan filter kategori & lightbox keyboard-accessible
+  6. Galeri perjalanan masonry grid langsung dari Instagram resmi `@elizztravelgroup` dengan filter tipe media & lightbox keyboard-accessible
   7. Pengalaman Jamaah dengan slider modern berlabel placeholder jujur
   8. Informasi & Panduan Umroh (1 artikel utama besar + 5 artikel terstruktur)
   9. CTA penuh dengan fotografi Ka'bah & overlay emerald

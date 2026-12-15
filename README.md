@@ -98,10 +98,10 @@ npm run start
 │   ├── components/         # Komponen UI per bagian halaman
 │   ├── data/
 │   │   ├── articles.ts     # Data artikel panduan Umroh
-│   │   ├── gallery.ts      # Data galeri foto & dokumentasi pamflet
 │   │   ├── packages.ts     # Data paket Umroh resmi (Syawal & Awal Ramadhan)
 │   │   └── site.ts         # Data navigasi, hero slider, keunggulan, profil, testimoni
 │   └── lib/
+│       ├── instagram.ts    # Pengambil kiriman galeri resmi Instagram @elizztravelgroup
 │       └── whatsapp.ts     # Kontak resmi, rekening BSI, & helper URL WhatsApp
 ├── next.config.ts
 ├── package.json
@@ -120,9 +120,8 @@ Seluruh konten website dikelola langsung melalui file data di `src/data/` dan `s
 2. **Memperbarui Paket Umroh & Pamflet**
    - Simpan file gambar pamflet baru ke folder `public/images/brand/`.
    - Buka [`src/data/packages.ts`](src/data/packages.ts) dan sesuaikan daftar `UMRAH_PACKAGES` (harga, jadwal, hotel, maskapai, fasilitas, serta path gambar di `image` dan `pamphletImages`).
-3. **Menambah Foto Galeri**
-   - Simpan gambar di `public/images/photos/` atau `public/images/brand/`.
-   - Tambahkan entri baru pada array `GALLERY_ITEMS` di [`src/data/gallery.ts`](src/data/gallery.ts).
+3. **Memperbarui Galeri**
+   - Bagian **Galeri Perjalanan Umroh** otomatis mengambil kiriman terbaru dari Instagram resmi [`@elizztravelgroup`](https://www.instagram.com/elizztravelgroup/) melalui [`src/lib/instagram.ts`](src/lib/instagram.ts) dan [`src/app/api/instagram/route.ts`](src/app/api/instagram/route.ts).
 4. **Menambah Artikel Edukasi**
    - Buka [`src/data/articles.ts`](src/data/articles.ts) dan tambahkan objek artikel baru ke `UMRAH_ARTICLES`. Halaman `/artikel/[slug]` akan otomatis terbuat saat build.
 5. **Mengubah Urutan Navigasi, Hero Slider, atau Profil Perusahaan**

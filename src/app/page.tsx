@@ -8,18 +8,22 @@ import { ArticlesSection } from "@/components/ArticlesSection";
 import { CtaBanner } from "@/components/CtaBanner";
 import { ContactSection } from "@/components/ContactSection";
 import { fetchPackages } from "@/lib/packages-repo";
+import { fetchInstagramGallery } from "@/lib/instagram";
 
 export const dynamic = "force-dynamic";
 
 export default async function HomePage() {
-  const packages = await fetchPackages();
+  const [packages, instagramFeed] = await Promise.all([
+    fetchPackages(),
+    fetchInstagramGallery(),
+  ]);
 
   return (
     <>
       <HeroSlider />
       <PackagesSection packages={packages} />
       <WhyChooseSection />
-      <GallerySection />
+      <GallerySection initialFeed={instagramFeed} />
       <TestimonialSection />
       <ArticlesSection />
       <CtaBanner />
