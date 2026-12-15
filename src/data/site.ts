@@ -86,13 +86,6 @@ export const HERO_SLIDES: HeroSlide[] = [
   },
 ];
 
-export const HERO_HIGHLIGHTS = [
-  "Pelayanan Profesional",
-  "Pembimbing Berpengalaman",
-  "Perjalanan Nyaman",
-  "Pendampingan Jamaah",
-] as const;
-
 export const ABOUT_CONTENT = {
   title: "Mengenal EL IZZ TRAVEL GROUP",
   description:

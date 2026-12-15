@@ -16,7 +16,7 @@ Dial: ENERGY 2 / RHYTHM 3 / MOTION 2
 - **ENERGY 2 (Balanced Prestige)**: Tenang, terhormat, hangat, dan berwibawa. Hierarki fokus jelas pada setiap layar tanpa efek neon atau kilau artifisial.
 - **RHYTHM 3 (Varied Composition)**: Komposisi antar-bagian bervariasi mengikuti narasi pengguna:
   1. Top bar kontak + Sticky navbar fungsional
-  2. Hero slider full-width berbingkai arsitektural + plinth 4 keunggulan
+  2. Hero slider full-width berbingkai arsitektural
   3. Tentang Kami asimetris (narasi + profil visual Masjidil Haram & legalitas pamflet)
   4. Paket Umroh dengan filter kategori, kartu resmi Syawwal 2027 sebagai sorotan utama, dan paket simulasi berlabel jujur
   5. Mengapa Memilih Kami (2 pilar utama bertingkat + 4 daftar terstruktur, bukan 6 kartu identik)

@@ -3,21 +3,10 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useReducedMotion } from "framer-motion";
-import {
-  ChevronLeft,
-  ChevronRight,
-  Pause,
-  Play,
-  ShieldCheck,
-  BookOpen,
-  Compass,
-  Users,
-} from "lucide-react";
-import { HERO_HIGHLIGHTS, HERO_SLIDES } from "@/data/site";
+import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
+import { HERO_SLIDES } from "@/data/site";
 import { COMPANY_INFO } from "@/lib/whatsapp";
 import { ConsultationModal } from "./ConsultationModal";
-
-const HIGHLIGHT_ICONS = [ShieldCheck, BookOpen, Compass, Users];
 
 export function HeroSlider() {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -133,78 +122,58 @@ export function HeroSlider() {
             </div>
           </div>
 
-          {/* Slide Navigation + Location Caption + 4 Highlights */}
-          <div className="mt-10 space-y-5">
-            <div className="flex flex-wrap items-center justify-between gap-4 border-t border-white/20 pt-4">
-              <div className="text-xs sm:text-sm">
-                <span className="font-semibold text-gold-light">{currentSlide.location}: </span>
-                <span className="text-white/90">{currentSlide.title}</span>
-              </div>
-
-              <div className="flex items-center gap-2 pr-14 sm:pr-0">
-                <button
-                  type="button"
-                  onClick={() => setIsPaused((p) => !p)}
-                  aria-label={isPaused ? "Lanjutkan putar slide otomatis" : "Jeda putar slide otomatis"}
-                  aria-pressed={isPaused}
-                  className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-white/30 bg-emerald-deep/75 text-white hover:bg-emerald-forest"
-                >
-                  {isPaused ? (
-                    <Play className="h-4 w-4" aria-hidden="true" />
-                  ) : (
-                    <Pause className="h-4 w-4" aria-hidden="true" />
-                  )}
-                </button>
-                <button
-                  type="button"
-                  onClick={handlePrev}
-                  aria-label="Slide sebelumnya"
-                  className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-white/30 bg-emerald-deep/75 text-white hover:bg-emerald-forest"
-                >
-                  <ChevronLeft className="h-5 w-5" aria-hidden="true" />
-                </button>
-                <div className="flex items-center gap-1.5 px-1" role="tablist" aria-label="Pilih slide hero">
-                  {HERO_SLIDES.map((s, idx) => (
-                    <button
-                      key={s.id}
-                      type="button"
-                      role="tab"
-                      aria-selected={idx === activeIndex}
-                      aria-label={`Tampilkan slide ${idx + 1}: ${s.title}`}
-                      onClick={() => setActiveIndex(idx)}
-                      className={`h-2.5 rounded-full transition-all ${
-                        idx === activeIndex ? "w-7 bg-gold-accent" : "w-2.5 bg-white/45 hover:bg-white/75"
-                      }`}
-                    />
-                  ))}
-                </div>
-                <button
-                  type="button"
-                  onClick={handleNext}
-                  aria-label="Slide berikutnya"
-                  className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-white/30 bg-emerald-deep/75 text-white hover:bg-emerald-forest"
-                >
-                  <ChevronRight className="h-5 w-5" aria-hidden="true" />
-                </button>
-              </div>
+          {/* Slide Navigation + Location Caption */}
+          <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-white/20 pt-4">
+            <div className="text-xs sm:text-sm">
+              <span className="font-semibold text-gold-light">{currentSlide.location}: </span>
+              <span className="text-white/90">{currentSlide.title}</span>
             </div>
 
-            {/* 4 Hero Highlights Plinth */}
-            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
-              {HERO_HIGHLIGHTS.map((label, idx) => {
-                const Icon = HIGHLIGHT_ICONS[idx];
-                return (
-                  <div
-                    key={label}
-                    className="flex items-center gap-3 rounded-lg border border-white/20 bg-[#042f24]/80 px-4 py-3"
-                  >
-                    <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-gold-accent/20 text-gold-light">
-                      <Icon className="h-4 w-4" aria-hidden="true" />
-                    </span>
-                    <span className="text-sm font-semibold text-white">{label}</span>
-                  </div>
-                );
-              })}
+            <div className="flex items-center gap-2 pr-14 sm:pr-0">
+              <button
+                type="button"
+                onClick={() => setIsPaused((p) => !p)}
+                aria-label={isPaused ? "Lanjutkan putar slide otomatis" : "Jeda putar slide otomatis"}
+                aria-pressed={isPaused}
+                className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-white/30 bg-emerald-deep/75 text-white hover:bg-emerald-forest"
+              >
+                {isPaused ? (
+                  <Play className="h-4 w-4" aria-hidden="true" />
+                ) : (
+                  <Pause className="h-4 w-4" aria-hidden="true" />
+                )}
+              </button>
+              <button
+                type="button"
+                onClick={handlePrev}
+                aria-label="Slide sebelumnya"
+                className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-white/30 bg-emerald-deep/75 text-white hover:bg-emerald-forest"
+              >
+                <ChevronLeft className="h-5 w-5" aria-hidden="true" />
+              </button>
+              <div className="flex items-center gap-1.5 px-1" role="tablist" aria-label="Pilih slide hero">
+                {HERO_SLIDES.map((s, idx) => (
+                  <button
+                    key={s.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={idx === activeIndex}
+                    aria-label={`Tampilkan slide ${idx + 1}: ${s.title}`}
+                    onClick={() => setActiveIndex(idx)}
+                    className={`h-2.5 rounded-full transition-all ${
+                      idx === activeIndex ? "w-7 bg-gold-accent" : "w-2.5 bg-white/45 hover:bg-white/75"
+                    }`}
+                  />
+                ))}
+              </div>
+              <button
+                type="button"
+                onClick={handleNext}
+                aria-label="Slide berikutnya"
+                className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-white/30 bg-emerald-deep/75 text-white hover:bg-emerald-forest"
+              >
+                <ChevronRight className="h-5 w-5" aria-hidden="true" />
+              </button>
             </div>
           </div>
         </div>
